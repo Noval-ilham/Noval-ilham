@@ -2,7 +2,6 @@
 
 📊 Aspiring Data Analyst | 🎓 Mathematics Education Graduate
 
-I have a background in Mathematics Education and a strong interest in Data Analytics. <br>
 Through various assignments, case studies, and projects, I have developed skills in data processing, exploratory analysis, statistical methods, business analytics, and data visualization. I enjoy exploring data to identify patterns, understand business problems, and generate meaningful insights.
 
 🛠️ Technical Skills
