@@ -13,6 +13,7 @@ Through various assignments, case studies, and projects, I have developed skills
 ***Tableau:***  Data Visualization, Dashboard Development <br>
 
 📊 Analytical Competencies
+
 ***Data Preparation:***  Data Cleaning, Data Manipulation, Data Transformation, ETL <br>
 ***Data Analysis:***  Exploratory Data Analysis (EDA), Descriptive Statistics, Hypothesis Testing, A/B Testing <br>
 ***Business Analytics:***  Business Understanding, Marketing Analytics, Product Analytics, People Analytics <br>
